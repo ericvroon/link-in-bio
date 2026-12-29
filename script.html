@@ -1,0 +1,36 @@
+<script>
+(function () {
+  var doel = document.querySelector('main .builder');
+  if (!doel) { return; }
+  if (!window.fetch) { return; }
+  var taal = location.pathname.indexOf('/en') === 0 ? 'en' : 'nl';
+  var mag = ['SECTION', 'DIV', 'H1', 'H2', 'H3', 'H4', 'H5', 'P', 'A', 'BR', 'FIGURE', 'IMG', 'STRONG', 'EM', 'SPAN'];
+  var attr = ['class', 'href', 'src', 'alt', 'data-cover', 'loading', 'target', 'rel'];
+  function veilig(url) {
+    return /^(\/[^\/]|https:\/\/mezzogiorno\.org\/|https:\/\/api\.whatsapp\.com\/)/.test(url);
+  }
+  function kenmerk(el) {
+    return Array.from(el.querySelectorAll('section h1, section h2, section h3, section h4, section h5, section p, section a, section img')).map(function (e) {
+      var foto = e.getAttribute('data-src') || e.getAttribute('src') || '';
+      return e.tagName + e.textContent.replace(/\s+/g, '') + (e.getAttribute('href') || '') + foto.split('?')[0];
+    }).join('|');
+  }
+  fetch('https://raw.githubusercontent.com/ericvroon/link-in-bio/main/' + taal + '.html').then(function (r) {
+    if (!r.ok) { throw new Error('geen inhoud'); }
+    return r.text();
+  }).then(function (tekst) {
+    var nieuw = new DOMParser().parseFromString(tekst, 'text/html').body;
+    Array.from(nieuw.querySelectorAll('*')).forEach(function (e) {
+      if (mag.indexOf(e.tagName) === -1) { e.remove(); return; }
+      Array.from(e.attributes).forEach(function (a) {
+        var weg = attr.indexOf(a.name) === -1;
+        if (a.name === 'href' || a.name === 'src') { weg = !veilig(a.value); }
+        if (weg) { e.removeAttribute(a.name); }
+      });
+    });
+    if (!nieuw.querySelector('section h1')) { return; }
+    if (kenmerk(nieuw) === kenmerk(doel)) { return; }
+    doel.innerHTML = nieuw.innerHTML;
+  }).catch(function () {});
+})();
+</script>
