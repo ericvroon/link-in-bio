@@ -1,16 +1,20 @@
 # link-in-bio
 
-De tegels met boeren en producten op de link-in-bio pagina's van Mezzogiorno:
+De inhoud van de link-in-bio pagina's van Mezzogiorno. GitHub Pages publiceert de branch `main` op https://ericvroon.github.io/link-in-bio/ en de website toont die pagina's in een venster (iframe).
 
-- `nl/index.html` is te zien op https://mezzogiorno.org/nl/ig/
-- `en/index.html` is te zien op https://mezzogiorno.org/en/ig/
+- `posts/`: de laatste posts bovenaan, dan eerdere posts en producten.
+- `nl/` en `en/`: de vorige versie, met vaste tegels. Laat deze staan zolang de website ze nog gebruikt.
 
-GitHub Pages publiceert de branch `main` op https://ericvroon.github.io/link-in-bio/. De website toont die pagina's in een venster (iframe). De rest van de pagina, zoals de kop, knoppen en nieuwsbrief, staat in de website zelf.
+Een nieuwe post toevoegen:
 
-Bij een wijziging:
+1. Zet een liggende uitsnede van het beeld (900 pixels breed) in `posts/fotos/`.
+2. Voeg de post toe aan `posts/posts.json`, met datum, titel, tekst, knop en link in het Nederlands en Engels.
+3. Draai `python3 posts/bouw.py`. De nieuwste post komt groot bovenaan, de vier daarvoor eronder. Zijn er nog geen vijf posts, dan vullen boeren de lege plekken.
 
-- Houd het bij zes boeren en vier producten. Het venster heeft een vaste hoogte, dus vervang een tegel in plaats van er een toe te voegen.
-- Geef elke link `target="_top"`, anders opent hij in het venster.
+Let op:
+
+- Voeg een post pas toe als hij echt online staat.
+- Het venster heeft een vaste hoogte en geen schuifbalk. Houd titels en teksten kort en controleer op telefoonformaat of alles past.
 - Deze repository is openbaar: zet hier alleen inhoud in die op de pagina mag staan.
 
 De lettertypes Newsreader en Hanken Grotesk zijn vrij te gebruiken (zie `fonts/`).
