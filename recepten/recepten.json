@@ -1,0 +1,24 @@
+{
+  "amatriciana": {
+    "vakken": [
+      {"producten": ["gepelde-tomaten", "cherry-tomaten"], "soort": {"nl": "Tomaten", "en": "Tomatoes"}},
+      {"producten": ["guanciale", "pancetta"], "soort": {"nl": "Wangspek", "en": "Cured pork"}},
+      {"producten": ["linguine", "strozzapreti", "strascinate", "orecchiette"], "soort": {"nl": "Pasta", "en": "Pasta"}}
+    ],
+    "extra": ["passata-van-tomaten", "strascinate", "orecchiette", "cherry-tomaten"]
+  },
+  "gricia": {
+    "vakken": [
+      {"producten": ["guanciale", "pancetta"], "soort": {"nl": "Wangspek", "en": "Cured pork"}},
+      {"producten": ["paccheri", "rigatoni", "strozzapreti", "cavatelli"], "soort": {"nl": "Pasta", "en": "Pasta"}}
+    ],
+    "extra": ["cavatelli", "strascinate", "orecchiette", "strozzapreti"]
+  },
+  "pomodoro": {
+    "vakken": [
+      {"producten": ["gepelde-tomaten", "cherry-tomaten"], "soort": {"nl": "Tomaten", "en": "Tomatoes"}},
+      {"producten": ["strascinate", "orecchiette", "strozzapreti"], "soort": {"nl": "Pasta", "en": "Pasta"}}
+    ],
+    "extra": ["cherry-tomaten", "passata-van-tomaten", "gehalveerde-gele-tomaten", "strozzapreti"]
+  }
+}
