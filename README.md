@@ -1,12 +1,16 @@
 # link-in-bio
 
-Inhoud van de link-in-bio pagina's van Mezzogiorno:
+De tegels met boeren en producten op de link-in-bio pagina's van Mezzogiorno:
 
-- `nl.html` staat op https://mezzogiorno.org/nl/ig/
-- `en.html` staat op https://mezzogiorno.org/en/ig/
+- `nl/index.html` is te zien op https://mezzogiorno.org/nl/ig/
+- `en/index.html` is te zien op https://mezzogiorno.org/en/ig/
 
-`script.html` staat eenmalig onderaan de code van beide pagina's. Het haalt de inhoud hier op (branch `main`) en toont die in de stijl van de website. Een wijziging is na ongeveer vijf minuten zichtbaar. Lukt het ophalen niet, dan blijft de inhoud staan die in de website zelf is geplakt.
+GitHub Pages publiceert de branch `main` op https://ericvroon.github.io/link-in-bio/. De website toont die pagina's in een venster (iframe). De rest van de pagina, zoals de kop, knoppen en nieuwsbrief, staat in de website zelf.
 
-Het script laat alleen gewone tekst, foto's en links toe. Links en foto's mogen alleen naar mezzogiorno.org of WhatsApp gaan.
+Bij een wijziging:
 
-Deze repository is openbaar: zet hier alleen inhoud in die op de pagina mag staan.
+- Houd het bij zes boeren en vier producten. Het venster heeft een vaste hoogte, dus vervang een tegel in plaats van er een toe te voegen.
+- Geef elke link `target="_top"`, anders opent hij in het venster.
+- Deze repository is openbaar: zet hier alleen inhoud in die op de pagina mag staan.
+
+De lettertypes Newsreader en Hanken Grotesk zijn vrij te gebruiken (zie `fonts/`).
