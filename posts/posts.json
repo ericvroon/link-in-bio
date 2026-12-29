@@ -1,0 +1,141 @@
+{
+  "posts": [
+    {
+      "datum": "2026-12-28",
+      "foto": "fotos/wie-ik-ben.jpg",
+      "nl": {
+        "titel": "Een stukje Zuid-Italië, thuis bij jou",
+        "tekst": "Ik ben Eric. Ik breng wijn, pasta en olijfolie van kleine boeren rechtstreeks naar Nederland. Een groot deel van wat je betaalt, komt bij de boer terecht.",
+        "knop": "Zo werkt het",
+        "link": "/nl/hoe-het-werkt/"
+      },
+      "en": {
+        "titel": "A piece of Southern Italy, at your home",
+        "tekst": "I am Eric. I bring wine, pasta and olive oil from small farmers straight to the Netherlands. A large part of what you pay goes to the farmer.",
+        "knop": "How it works",
+        "link": "/en/how-it-works/"
+      }
+    }
+  ],
+  "boeren": [
+    {
+      "foto": "/images/producers/caroli-family(2).jpg",
+      "nl": {
+        "titel": "Familie Caroli",
+        "sub": "Pasta en olijfolie, Puglia",
+        "link": "/nl/the-producers/antica-masseria-caroli/"
+      },
+      "en": {
+        "titel": "The Caroli family",
+        "sub": "Pasta and olive oil, Puglia",
+        "link": "/en/the-producers/antica-masseria-caroli/"
+      }
+    },
+    {
+      "foto": "/images/content/luigi-9.jpg",
+      "nl": {
+        "titel": "Luigi di Tuccio",
+        "sub": "Wijn en tomaten, Puglia",
+        "link": "/nl/the-producers/antica-enotria/"
+      },
+      "en": {
+        "titel": "Luigi di Tuccio",
+        "sub": "Wine and tomatoes, Puglia",
+        "link": "/en/the-producers/antica-enotria/"
+      }
+    },
+    {
+      "foto": "/images/producers/pasquale-romano.jpg",
+      "nl": {
+        "titel": "Familie Romano",
+        "sub": "Olijfolie, Etna",
+        "link": "/nl/the-producers/frantoio-romano/"
+      },
+      "en": {
+        "titel": "The Romano family",
+        "sub": "Olive oil, Etna",
+        "link": "/en/the-producers/frantoio-romano/"
+      }
+    },
+    {
+      "foto": "/images/content/luigi-1_1672397031.jpg",
+      "nl": {
+        "titel": "Familie Viola",
+        "sub": "Wijn, Calabrië",
+        "link": "/nl/the-producers/cantine-viola/"
+      },
+      "en": {
+        "titel": "The Viola family",
+        "sub": "Wine, Calabria",
+        "link": "/en/the-producers/cantine-viola/"
+      }
+    },
+    {
+      "foto": "/images/producers/vincenzo-en-angelo-1(1).jpg",
+      "nl": {
+        "titel": "Tenuta Augustea",
+        "sub": "Wijn, Vesuvius",
+        "link": "/nl/the-producers/tenuta-augustea/"
+      },
+      "en": {
+        "titel": "Tenuta Augustea",
+        "sub": "Wine, Vesuvius",
+        "link": "/en/the-producers/tenuta-augustea/"
+      }
+    }
+  ],
+  "producten": [
+    {
+      "foto": "/images/content/gialli-1.jpg",
+      "nl": {
+        "titel": "Gele tomaten",
+        "sub": "Bestel mee",
+        "link": "/nl/product/gehalveerde-gele-tomaten/"
+      },
+      "en": {
+        "titel": "Yellow tomatoes",
+        "sub": "Join the order",
+        "link": "/en/product/halved-yellow-tomatoes/"
+      }
+    },
+    {
+      "foto": "/images/content/pelati-2.jpg",
+      "nl": {
+        "titel": "Gepelde tomaten",
+        "sub": "Bestel mee",
+        "link": "/nl/product/gepelde-tomaten/"
+      },
+      "en": {
+        "titel": "Peeled tomatoes",
+        "sub": "Join the order",
+        "link": "/en/product/peeled-tomatoes/"
+      }
+    },
+    {
+      "foto": "/images/content/pers-1.Jpeg",
+      "nl": {
+        "titel": "Olie van de Etna",
+        "sub": "Bestel mee",
+        "link": "/nl/product/le-sciare/"
+      },
+      "en": {
+        "titel": "Oil from Mount Etna",
+        "sub": "Join the order",
+        "link": "/en/product/le-sciare-5l/"
+      }
+    },
+    {
+      "foto": "/images/content/pasta-fabriek-groot.jpg",
+      "nl": {
+        "titel": "Orecchiette",
+        "sub": "Bestel mee",
+        "link": "/nl/product/orecchiette/"
+      },
+      "en": {
+        "titel": "Orecchiette",
+        "sub": "Join the order",
+        "link": "/en/product/orecchiette/"
+      }
+    }
+  ]
+}
