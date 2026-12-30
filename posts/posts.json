@@ -15,6 +15,22 @@
         "knop": "How it works",
         "link": "/en/how-it-works/"
       }
+    },
+    {
+      "datum": "2026-12-30",
+      "foto": "fotos/hoe-het-werkt.jpg",
+      "nl": {
+        "titel": "Hoe komt Zuid-Italië op jouw tafel?",
+        "tekst": "Er zit geen exporteur, groothandel of winkel tussen. Daarom gaat een groot deel van de prijs naar de boer. Welke boer steun jij?",
+        "knop": "Bekijk de boeren",
+        "link": "/nl/the-producers/"
+      },
+      "en": {
+        "titel": "How does Southern Italy get to your table?",
+        "tekst": "There is no exporter, wholesaler or shop in between. That is why a large part of the price goes to the farmer. Which farmer will you support?",
+        "knop": "Meet the farmers",
+        "link": "/en/the-producers/"
+      }
     }
   ],
   "boeren": [
