@@ -31,6 +31,22 @@
         "knop": "Meet the farmers",
         "link": "/en/the-producers/"
       }
+    },
+    {
+      "datum": "2027-01-02",
+      "foto": "fotos/caroli.jpg",
+      "nl": {
+        "titel": "Vier generaties olijfolie",
+        "tekst": "Stefano Caroli groeide op in de olijfmolen van zijn opa in Puglia. Nu koop je zijn olie rechtstreeks van hem.",
+        "knop": "Lees zijn verhaal",
+        "link": "/nl/the-producers/antica-masseria-caroli/"
+      },
+      "en": {
+        "titel": "Four generations of olive oil",
+        "tekst": "Stefano Caroli grew up in his grandfather's olive mill in Puglia. Now you buy his oil directly from him.",
+        "knop": "Read his story",
+        "link": "/en/the-producers/antica-masseria-caroli/"
+      }
     }
   ],
   "boeren": [
